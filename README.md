@@ -33,13 +33,3 @@ src/carrinho/
   modelo/     Produto, ItemCarrinho, ResumoPedido, Carrinho (Context)
 test/carrinho/TesteCarrinho.java
 ```
-
-## Acentos no console
-
-Se os acentos aparecerem como `?` ou caracteres estranhos, force UTF-8 na execução:
-
-```bash
-java -Dstdout.encoding=UTF-8 -cp out carrinho.Main
-```
-
-No Windows (cmd), rode antes `chcp 65001`.

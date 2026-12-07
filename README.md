@@ -5,23 +5,6 @@ Prova de conceito em Java (console) do trabalho de UML e Padrões de Projeto.
 - **Strategy** (comportamental): `carrinho/frete`, com cálculo de frete intercambiável.
 - **Decorator** (estrutural): `carrinho/desconto`, com cupons de desconto empilháveis.
 
-## Como executar
-
-Requer JDK 17 ou superior, sem dependências externas.
-
-```bash
-javac -d out $(find src test -name "*.java")   # compilar
-java -cp out carrinho.Main                      # demonstração em console
-java -cp out carrinho.TesteCarrinho             # testes automatizados
-```
-
-No Windows (PowerShell):
-
-```powershell
-javac -d out (Get-ChildItem -Recurse src,test -Filter *.java).FullName
-java -cp out carrinho.Main
-java -cp out carrinho.TesteCarrinho
-```
 
 ## Estrutura
 
